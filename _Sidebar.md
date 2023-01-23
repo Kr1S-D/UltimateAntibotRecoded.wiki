@@ -1,5 +1,5 @@
 ## Plugin Basic
-* [Installation](www.google.com)
-* [Configuration](www.google.com)
-* [FAQ](www.google.com)
-* [Common Issues](www.google.com)
+* [Installation](installation)
+* [Configuration](configuration)
+* [FAQ](faq)
+* [Common Issues](common-issues)
